@@ -406,9 +406,30 @@ export default function App() {
 
       <footer>
         <div className="wrap">
-          <span>© 2026 Maitri K. Dhamecha</span>
-          <span>Open to work</span>
-          <span>Full Stack Developer</span>
+          <div className="footer-brand">
+            <a className="footer-name" href="#home">Maitri K. Dhamecha</a>
+            <p>Full Stack Developer creating thoughtful digital experiences.</p>
+          </div>
+
+          <nav className="footer-nav" aria-label="Footer">
+            {PAGES.map((p) => (
+              <a key={p.id} href={`#${p.id}`}>{p.label}</a>
+            ))}
+          </nav>
+
+          <div className="footer-actions">
+            <span className="availability"><i aria-hidden="true"></i>Open to work</span>
+            <div className="footer-social">
+              <a href="https://www.linkedin.com/in/maitri-dhamecha-934340336" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a href="https://github.com/maitridhamecha178" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+              <a href={`mailto:${EMAIL}`} aria-label="Email">@</a>
+            </div>
+          </div>
+
+          <div className="footer-bottom">
+            <span>© 2026 Maitri K. Dhamecha</span>
+            <a href="#home">Back to top ↑</a>
+          </div>
         </div>
       </footer>
     </>
