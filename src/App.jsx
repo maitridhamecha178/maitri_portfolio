@@ -7,6 +7,7 @@ import "./App.css";
 import developerImage from "./Cheerful Developer Coding Workspace.png";
 import profileImage from "./DP.png";
 import thankYouImage from "./ThankYou.png";
+import cvFile from "./Maitri_Resume_updated.pdf";
 
 const PAGES = [
   { id: "home", label: "Home" },
@@ -104,6 +105,7 @@ function Home() {
           <div className="row">
             <a className="btn" href="#projects">See my projects</a>
             <a className="btn ghost" href="#contact">Get in touch</a>
+            <a className="btn ghost" href={cvFile} download target="_blank" rel="noopener noreferrer">Download CV</a>
           </div>
         </div>
         <div className="win" aria-hidden="true">
