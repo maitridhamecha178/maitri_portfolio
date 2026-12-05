@@ -6,7 +6,7 @@ import eventShot from "./Event management.png";
 import "./App.css";
 import developerImage from "./Cheerful Developer Coding Workspace.png";
 import profileImage from "./DP.png";
-import thankYouImage from "./Thankyou.png";
+import thankYouImage from "./ThankYou.png";
 
 const PAGES = [
   { id: "home", label: "Home" },
